@@ -30,3 +30,15 @@ All SVGs contain text/paths/gradients/shapes only. No `script`, no `foreignObjec
 - Existing baselines: [Chromatic Violence Lab](./CHROMATIC-VIOLENCE-LAB.md), [Crystal Lab](./CRYSTAL-LAB.md), [Shenanigans Lab](./SHENANIGANS.md)
 
 [Return to the console](./README.md)
+
+## First live-render observations (2026-12-25)
+
+Tested in a signed-out Chromium browser on the branch's GitHub Markdown preview, not a local imitation. Result:
+
+- The 929 px wide Markdown article showed no horizontal overflow. Light-mode hero was selected and rendered; all 18 image occurrences (including optional disclosure assets) loaded. Four optical tile links and the recursive monitor were visually verified.
+- Opening nested disclosure panels worked. The native Mermaid reactor displayed the six named nodes in the embedded renderer.
+- The native ASCII STL Markdown renderer displayed the blue faceted jewel with controls for Solid / Surface Angle / Wireframe, rotation, zoom and pan.
+- Named SVG fragment IDs survived in the rendered `src` attributes, and the three small specimens changed their positions, **but the image's intrinsic 900×250 aspect ratio caused adjacent tiles to leak into the requested viewport**. This is a partial effect, not isolated production sprites; use separate assets or a correctly sized standalone viewport for robust final cards.
+- The dark hero source was present and validated as a well-formed SVG; the browser remained in light mode during this check. The slow-rave art loaded and uses a reduced-motion media query; precise animation/reduced-motion behavior and a 390 px physical mobile viewport were not measured.
+
+The main branch remains unchanged. All eleven SVG assets passed XML parsing and contained no script/foreignObject or network resources. The STL has 32 triangles and all 48 unique edges occur exactly twice.

@@ -108,7 +108,7 @@ The diagram colors are native node styles, not injected page CSS. If the embedde
 <td width="33%" align="center"><img src="./assets/prism-panic/spectral-sprite.svg#void" width="100%" alt="Void viewport"><br><b>VOID</b></td>
 </tr></table>
 
-**Experiment, not a compatibility promise:** named SVG `view` fragments ask the browser to select different regions of one asset. If GitHub's image URL rewriting strips fragments, the full sheet is still visible above. The technique is not required for the main design.
+**Live-render finding:** named SVG `view` fragments survived in GitHub's HTML and moved the view, but the 900×250 intrinsic aspect ratio leaked neighboring tiles into the small crops. This is an experimental effect, not production sprite cropping. The original full sheet remains visible above.
 
 </details>
 
