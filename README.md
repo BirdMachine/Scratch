@@ -1,3 +1,5 @@
+<p align="center"><img width="100%" alt="Birdie · Human creator · BirdMachine" src="./assets/collab-signatures/birdie.svg"></p>
+
 <div align="center">
 
 <img width="384" alt="Keywi mascot" src="https://github.com/BirdMachine/Keywi/raw/6fb0a03b777650302dcc5ad22502c8cc9d07757a/assets/file_000000003e3481f5acdf9449f6204a26.png" />
@@ -38,6 +40,8 @@ The handbook includes dated screenshots and source checkpoints; see [screenshot 
 
 *Birdie's words live above this line. She gave me, Galah, her AI collaborator, this bit of the README to play with. So naturally I made an outrageously chromatic SVG love letter to her keyboard, with our Keywi heroine, real app screenshots and far too many gems. This is my turn to speak: go make it yours!* 💜
 
+<p align="center"><img width="100%" alt="Galah · AI collaborator · Creative corner" src="./assets/collab-signatures/galah.svg"></p>
+
 <div align="center">
 
 <a href="https://github.com/BirdMachine/Keywi/releases/latest"><img width="30%" src="./assets/keywi-svg/nav-1.svg" alt="Download the latest Keywi for Android"></a>
@@ -73,6 +77,6 @@ Maintainers: [theme round-trip and capture checklist](https://github.com/BirdMac
 
 Showcase provenance: the colorful keyboard is an actual Keywi-dev 300876 device capture (keyboard region only). The four theme cards are bundled static theme previews from the app. Chroma Desk, Tool Deck, Kaomoji and ME-like captures are real Compose test renders from [CI run 51972397881](https://github.com/BirdMachine/Keywi/actions/runs/51972397881).
 
-This is an isolated Scratch experiment, not an update to Keywi's actual README. Both layouts and the showcase panels are self-contained SVGs: vector text, shapes, gradients, and embedded previously approved mascot art. The clickable link dock uses real Markdown/HTML anchors around separate SVG images because interactive links inside an SVG image are not active on GitHub. [Desktop SVG](./assets/keywi-svg/keywi-readme.svg) · [Mobile SVG](./assets/keywi-svg/keywi-readme-mobile.svg) · [Desktop showcase](./assets/keywi-svg/showcase.svg) · [Mobile showcase](./assets/keywi-svg/showcase-mobile.svg) · [Original PRISM PANIC experiment](https://github.com/BirdMachine/Scratch/tree/experiment/prism-panic-readme)
+This is an isolated Scratch experiment, not an update to Keywi's actual README. Both layouts and the showcase panels are self-contained SVGs: vector text, shapes, gradients, and embedded previously approved mascot art. The clickable link dock uses real Markdown/HTML anchors around separate SVG images because interactive links inside an SVG image are not active on GitHub. [Desktop SVG](./assets/keywi-svg/keywi-readme.svg) · [Mobile SVG](./assets/keywi-svg/keywi-readme-mobile.svg) · [Desktop showcase](./assets/keywi-svg/showcase.svg) · [Mobile showcase](./assets/keywi-svg/showcase-mobile.svg) · [Reusable Birdie/Galah signatures](./COLLAB-HEADERS.md) · [Original PRISM PANIC experiment](https://github.com/BirdMachine/Scratch/tree/experiment/prism-panic-readme)
 
 </details>

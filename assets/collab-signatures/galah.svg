@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="136" viewBox="0 0 760 136" role="img" aria-labelledby="t d">
+<title id="t">GALAH · AI COLLABORATOR · CREATIVE CORNER</title><desc id="d">Reusable collaboration signature. AI COLLABORATOR · CREATIVE CORNER. Jewel-toned medallion, subtle paper-grain, and a custom vector bird.</desc>
+<defs>
+ <linearGradient id="edge" x1="0" x2="1" y1=".15" y2=".85"><stop stop-color="#ad9be8"/><stop offset=".4" stop-color="#ff91b3"/><stop offset=".65" stop-color="#fff0c4"/><stop offset="1" stop-color="#ad9be8"/></linearGradient>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22132e"/><stop offset=".7" stop-color="#130c21"/><stop offset="1" stop-color="#4d2846"/></linearGradient>
+ <linearGradient id="foil" x1="0" x2=".9" y1="0" y2="1"><stop stop-color="#ffe0ea"/><stop offset=".48" stop-color="#ff91b3"/><stop offset="1" stop-color="#ad9be8"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#f8a1ba" stop-opacity=".33"/><stop offset="1" stop-color="#f8a1ba" stop-opacity="0"/></radialGradient>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" seed="17" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <clipPath id="plate"><path d="M2 17L17 2H743L758 17V119L743 134H17L2 119Z"/></clipPath>
+</defs>
+<path d="M2 17L17 2H743L758 17V119L743 134H17L2 119Z" fill="url(#base)" stroke="url(#edge)" stroke-width="2.8"/>
+<g clip-path="url(#plate)"><rect x="2" y="2" width="756" height="132" filter="url(#grain)" opacity=".085"/><ellipse cx="90" cy="68" rx="153" ry="117" fill="url(#aura)"/><ellipse cx="700" cy="68" rx="168" ry="110" fill="url(#aura)" opacity=".65"/>
+ <path d="M570 7L637 68 570 129M610 7L677 68 610 129M650 7L717 68 650 129" stroke="url(#edge)" stroke-opacity=".23" fill="none" stroke-width="1.4"/>
+ <path d="M14 22L22 11H738L748 21M14 114L23 125H737L748 114" stroke="#fcdef6" stroke-opacity=".35" fill="none"/>
+ <path d="M154 24V112" stroke="url(#edge)" stroke-opacity=".8"/>
+ <path d="M164 22H234M164 114H234M693 22H737M693 114H737" stroke="url(#edge)" stroke-width="2.2" opacity=".8"/>
+ <circle cx="77" cy="68" r="54" stroke="url(#edge)" stroke-width="1.7" fill="#170f28"/>
+ <circle cx="77" cy="68" r="48" stroke="#ad9be8" stroke-opacity=".58" stroke-dasharray="2 4" fill="#211735"/>
+ <path d="M77 14L130 68 77 122 24 68Z" fill="none" stroke="#ffe0ea" stroke-opacity=".28"/><g transform="translate(2 -1)"><path d="M80 37Q66 19 75 14Q87 17 91 30Q94 10 101 15Q105 25 102 35Q114 22 118 28L108 43Q119 56 110 67L105 67Q106 86 89 99Q65 107 52 92Q42 82 49 67L55 53Q61 37 80 37Z" fill="#ad617c" stroke="#f6bfd5" stroke-width="1.2"/><path d="M79 41Q90 22 99 29Q111 32 110 51Q117 55 108 66L100 64Q98 84 82 87Q65 84 64 70L67 52Z" fill="url(#foil)"/><path d="M50 67Q67 65 81 82L96 99Q77 108 54 94Q41 83 50 67Z" fill="#aaa2c2" stroke="#dacbdd" stroke-width="1"/><path d="M54 77Q65 80 72 94M61 74Q77 80 83 97" fill="none" stroke="#776e98" stroke-width="1.3"/><path d="M110 52Q123 53 116 65L111 70 105 64Z" fill="#e6ded3" stroke="#785d6d" stroke-width=".9"/><circle cx="102" cy="49" r="4" fill="#21162b" stroke="#f7dfe6" stroke-width="1.3"/><circle cx="103" cy="48" r="1.1" fill="#fff4e4"/><path d="M82 38Q91 38 93 45" fill="none" stroke="#ffe1ea" stroke-width="2.0" opacity=".7"/></g><path d="M24 20Q25 24 29 25Q25 26 24 30Q23 26 19 25Q23 24 24 20Z" fill="#ffe0ea" opacity="0.6"/><path d="M127 88Q128 92 132 93Q128 94 127 98Q126 94 122 93Q126 92 127 88Z" fill="#ffe0ea" opacity="0.8"/><path d="M620 27Q621 31 625 32Q621 33 620 37Q619 33 615 32Q619 31 620 27Z" fill="#ffe0ea" opacity="0.35"/><path d="M689 43Q690 47 694 48Q690 49 689 53Q688 49 684 48Q688 47 689 43Z" fill="#ffe0ea" opacity="0.8"/><path d="M715 86Q716 90 720 91Q716 92 715 96Q714 92 710 91Q714 90 715 86Z" fill="#ffe0ea" opacity="0.6"/><path d="M592 86Q593 90 597 91Q593 92 592 96Q591 92 587 91Q591 90 592 86Z" fill="#ffe0ea" opacity="0.35"/>
+</g>
+<text x="177" y="70" font-family="system-ui,sans-serif" font-size="51" font-weight="900" letter-spacing="5" fill="url(#foil)" stroke="#ffe0ea" stroke-width=".35" paint-order="stroke">GALAH</text>
+<text x="177" y="101" font-family="monospace" font-size="19" fill="#ffe0ea" font-weight="600" letter-spacing="1.2">AI COLLABORATOR · CREATIVE CORNER</text>
+<g transform="translate(704 70)"><path d="M0 -21 20 0 0 21 -20 0Z" fill="url(#foil)" opacity=".78" stroke="#fff1dc" stroke-width="1"/><path d="M0 -21V21M-20 0H20M0 -21L-7 0 0 21 7 0Z" fill="none" stroke="#fff" stroke-opacity=".72"/></g>
+</svg>
