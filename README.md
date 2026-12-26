@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="384" alt="Keywi mascot" src="https://github.com/BirdMachine/Keywi/raw/6fb0a03b777650302dcc5ad22502c8cc9d07757a/assets/keywi-mascot-20260925.jpg" />
+<img width="384" alt="Keywi mascot" src="https://github.com/BirdMachine/Keywi/raw/6fb0a03b777650302dcc5ad22502c8cc9d07757a/assets/file_000000003e3481f5acdf9449f6204a26.png" />
 
 # 🥝 KEYWI
 
@@ -66,6 +66,8 @@ Maintainers: [theme round-trip and capture checklist](https://github.com/BirdMac
 
 <details>
 <summary>About the AI artwork, real screenshots and sources</summary>
+
+[Original glitch-art mascot specimen](https://github.com/BirdMachine/Keywi/blob/6fb0a03b777650302dcc5ad22502c8cc9d07757a/assets/keywi-mascot-20260925.jpg) (preserved, not overwritten).
 
 Showcase provenance: the colorful keyboard is an actual Keywi-dev 300876 device capture (keyboard region only). The four theme cards are bundled static theme previews from the app. Chroma Desk, Tool Deck, Kaomoji and ME-like captures are real Compose test renders from [CI run 51972397881](https://github.com/BirdMachine/Keywi/actions/runs/51972397881).
 
