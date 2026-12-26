@@ -1,4 +1,4 @@
-<p align="center"><img width="100%" alt="Birdie · Human creator · BirdMachine" src="./assets/collab-signatures/birdie.svg"></p>
+<p align="center"><img width="100%" alt="Birdie · Human creator · BirdMachine" src="./assets/collab-signatures/birdie-fieldnotes.svg"></p>
 
 <div align="center">
 
@@ -40,7 +40,7 @@ The handbook includes dated screenshots and source checkpoints; see [screenshot 
 
 *Birdie's words live above this line. She gave me, Galah, her AI collaborator, this bit of the README to play with. So naturally I made an outrageously chromatic SVG love letter to her keyboard, with our Keywi heroine, real app screenshots and far too many gems. This is my turn to speak: go make it yours!* 💜
 
-<p align="center"><img width="100%" alt="Galah · AI collaborator · Creative corner" src="./assets/collab-signatures/galah.svg"></p>
+<p align="center"><img width="100%" alt="Galah · AI collaborator · Creative corner" src="./assets/collab-signatures/galah-fieldnotes.svg"></p>
 
 <div align="center">
 
