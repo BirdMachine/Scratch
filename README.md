@@ -13,6 +13,11 @@
   <img width="100%" src="./assets/keywi-svg/keywi-readme.svg" alt="Keywi: a violently chromatic Android swipe keyboard. Three independent choices: gem cut, character layout, and theme. Install the stable release APK, enable and select Keywi, then customize your keyboard. A personal fork of Thumb-Key.">
 </picture>
 
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/keywi-svg/showcase-mobile.svg">
+  <img width="100%" src="./assets/keywi-svg/showcase.svg" alt="Real Keywi device keyboard capture from Dev 300876, four labeled built-in starter theme preview cards, and CI app-rendered captures of Chroma Desk, Tool Deck, Kaomoji, and ME-like cuts.">
+</picture>
+
 </div>
 
 <details>
@@ -48,6 +53,8 @@ Maintainers: [theme round-trip and capture checklist](https://github.com/BirdMac
 
 ---
 
-This is an isolated Scratch experiment, not an update to Keywi's actual README. Both layouts are self-contained SVGs: vector text, shapes, gradients, and embedded previously approved mascot art. The clickable link dock uses real Markdown/HTML anchors around separate SVG images because interactive links inside an SVG image are not active on GitHub. [Desktop SVG](./assets/keywi-svg/keywi-readme.svg) · [Mobile SVG](./assets/keywi-svg/keywi-readme-mobile.svg) · [Original PRISM PANIC experiment](https://github.com/BirdMachine/Scratch/tree/experiment/prism-panic-readme)
+Showcase provenance: the colorful keyboard is an actual Keywi-dev 300876 device capture (keyboard region only). The four theme cards are bundled static theme previews from the app. Chroma Desk, Tool Deck, Kaomoji and ME-like captures are real Compose test renders from [CI run 51972397881](https://github.com/BirdMachine/Keywi/actions/runs/51972397881).
+
+This is an isolated Scratch experiment, not an update to Keywi's actual README. Both layouts and the showcase panels are self-contained SVGs: vector text, shapes, gradients, and embedded previously approved mascot art. The clickable link dock uses real Markdown/HTML anchors around separate SVG images because interactive links inside an SVG image are not active on GitHub. [Desktop SVG](./assets/keywi-svg/keywi-readme.svg) · [Mobile SVG](./assets/keywi-svg/keywi-readme-mobile.svg) · [Desktop showcase](./assets/keywi-svg/showcase.svg) · [Mobile showcase](./assets/keywi-svg/showcase-mobile.svg) · [Original PRISM PANIC experiment](https://github.com/BirdMachine/Scratch/tree/experiment/prism-panic-readme)
 
 </details>
