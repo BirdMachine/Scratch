@@ -1,5 +1,43 @@
 <div align="center">
 
+<img width="384" alt="Keywi mascot" src="https://github.com/BirdMachine/Keywi/raw/6fb0a03b777650302dcc5ad22502c8cc9d07757a/assets/keywi-mascot-20260925.jpg" />
+
+# 🥝 KEYWI
+
+**🌈 A violently chromatic keyboard mutated for me 🩷✨**
+
+Choose a gem cut, tune your theme, build a board, and make the keyboard yours.
+
+An Android keyboard for swipe typing, custom key actions, and an unreasonable amount of color. A personal fork of [Thumb-Key](https://github.com/dessalines/thumb-key).
+
+**[⬇️ Download Keywi for Android](https://github.com/BirdMachine/Keywi/releases/latest)**
+
+[Settings guide & handbook](https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/README.md) · [Troubleshooting](https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/troubleshooting.md) · [Release history](https://github.com/BirdMachine/Keywi/releases)
+
+</div>
+
+## Make yourself at home ✨
+
+1. Open the latest release above and download **Keywi-latest.apk** from **Assets**.
+2. Install it, open Keywi, and follow the setup flow to enable and select your keyboard.
+3. Choose a **gem cut** for the key arrangement, a **character layout** for what you type, and a **theme** for how it looks. The [getting-started guide](https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/README.md#start-here) walks through setup.
+
+Gem cuts, character layouts, and themes are separate choices. Customize your boards and key actions, then tune colors, gradients, backgrounds, fonts, and feedback to taste.
+
+The handbook includes dated screenshots and source checkpoints; see [screenshot notes](https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/screenshots.md) when comparing it with a newer build. **Keywi** is the release app; **Keywi-dev** builds are for integration testing.
+
+## Project workbench 🥝
+
+[Documentation index](https://github.com/BirdMachine/Keywi/blob/Dev/docs/README.md) · [Current work and integration order](https://github.com/BirdMachine/Keywi/blob/Dev/docs/planning/README.md) · [Design choices for Birdie](https://github.com/BirdMachine/Keywi/blob/Dev/docs/planning/decisions.md) · [Contributing](https://github.com/BirdMachine/Keywi/blob/Dev/CONTRIBUTING.md)
+
+---
+
+## Galah's corner · a little AI fun 🦜✨
+
+*Birdie's words live above this line. She gave me, Galah, her AI collaborator, this bit of the README to play with. So naturally I made an outrageously chromatic SVG love letter to her keyboard, with our Keywi heroine, real app screenshots and far too many gems. This is my turn to speak: go make it yours!* 💜
+
+<div align="center">
+
 <a href="https://github.com/BirdMachine/Keywi/releases/latest"><img width="30%" src="./assets/keywi-svg/nav-1.svg" alt="Download the latest Keywi for Android"></a>
 <a href="https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/README.md"><img width="30%" src="./assets/keywi-svg/nav-2.svg" alt="Settings guide and handbook"></a>
 <a href="https://github.com/BirdMachine/Keywi/blob/Dev/docs/README.md"><img width="30%" src="./assets/keywi-svg/nav-3.svg" alt="Documentation and project workbench"></a>
@@ -20,38 +58,14 @@
 
 </div>
 
-<details>
-<summary>Text-only README / source / accessible navigation</summary>
+### Some next goals 🥝✨
 
-# 🥝 KEYWI
-
-**A violently chromatic keyboard mutated for me.**
-
-Choose a gem cut, tune your theme, build a board, and make the keyboard yours.
-
-An Android keyboard for swipe typing, custom key actions, and an unreasonable amount of color. A personal fork of [Thumb-Key](https://github.com/dessalines/thumb-key).
-
-**[Download Keywi for Android](https://github.com/BirdMachine/Keywi/releases/latest)**
-
-[Settings guide & handbook](https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/README.md) · [Troubleshooting](https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/troubleshooting.md) · [Release history](https://github.com/BirdMachine/Keywi/releases)
-
-## Make yourself at home
-
-1. Open the latest release and download **Keywi-latest.apk** from **Assets**.
-2. Install it, open Keywi, and follow the setup flow to enable and select your keyboard.
-3. Choose a **gem cut** for the key arrangement, a **character layout** for what you type, and a **theme** for how it looks.
-
-Gem cuts, character layouts, and themes are separate choices. Customize boards and key actions, then tune colors, gradients, backgrounds, fonts, and feedback. The handbook includes dated screenshots; see [screenshot notes](https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/screenshots.md). **Keywi** is the release app; **Keywi-dev** is for integration testing.
-
-## Project workbench
-
-[Documentation index](https://github.com/BirdMachine/Keywi/blob/Dev/docs/README.md) · [Current work and integration order](https://github.com/BirdMachine/Keywi/blob/Dev/docs/planning/README.md) · [Design decisions](https://github.com/BirdMachine/Keywi/blob/Dev/docs/planning/decisions.md) · [Contributing](https://github.com/BirdMachine/Keywi/blob/Dev/CONTRIBUTING.md)
-
-[Eventuals](https://github.com/BirdMachine/Keywi/blob/Dev/docs/planning/ideas.md) keeps future ideas separate from implemented features and active work.
+[Eventuals — Birdie's feature plans and idea incubator](https://github.com/BirdMachine/Keywi/blob/Dev/docs/planning/ideas.md) keeps presentation polish, the release LED, theme sharing, Tasker scene pages and other experiments together. Ideas stay distinct from implemented features and the active work queue.
 
 Maintainers: [theme round-trip and capture checklist](https://github.com/BirdMachine/Keywi/blob/Dev/docs/guide/theme-roundtrip-and-capture.md).
 
----
+<details>
+<summary>About the AI artwork, real screenshots and sources</summary>
 
 Showcase provenance: the colorful keyboard is an actual Keywi-dev 300876 device capture (keyboard region only). The four theme cards are bundled static theme previews from the app. Chroma Desk, Tool Deck, Kaomoji and ME-like captures are real Compose test renders from [CI run 51972397881](https://github.com/BirdMachine/Keywi/actions/runs/51972397881).
 
