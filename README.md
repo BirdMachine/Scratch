@@ -1,291 +1,153 @@
-# 🌈 README CHROMATIC VIOLENCE LAB ✨
+<div align="center">
 
-> A practical specimen sheet for discovering exactly how **unreasonably loud** a GitHub-rendered README can become without custom CSS.
-
-GitHub Markdown keeps arbitrary styling on a short leash, so our weapons are **emoji, Unicode, badges, SVG/image assets, tables, `<picture>`, `<details>`, limited HTML, and animation**. 😈
-
-<p align="center">
-  <img src="./assets/rainbow-divider.svg" alt="MAXIMUM README ENERGY rainbow banner">
-</p>
-
-# 🩷💜💙 𝕲𝕬𝕽𝕽𝕴𝕾𝕳 𝕳𝕰𝕬𝕯𝕴𝕹𝕲𝕾 💙💜🩷
-
-## ✨ ＦＵＬＬＷＩＤＴＨ ＣＨＡＯＳ ✨
-### 🌸 𝓕𝓪𝓷𝓬𝔂 𝓤𝓷𝓲𝓬𝓸𝓭𝓮 𝓒𝓱𝓪𝓸𝓼 🌸
-#### ⚡ 𝙄𝙏𝘼𝙇𝙄𝘾 𝙎𝘼𝙉𝙎 𝙈𝘼𝙔𝙃𝙀𝙈 ⚡
-
-> [!CAUTION]
-> 🌈 **CHROMATIC CONTAINMENT FAILURE.** Sunglasses are now PPE.
-
-## 🦜 Emoji as Structural Ornament
-
-🌺🌸🩷🌈✨🦜✨🌈🩷🌸🌺  
-💖 **WELCOME TO THE BIRD DIMENSION** 💖  
-🌺🌸🩷🌈✨🦜✨🌈🩷🌸🌺
-
-| ✨ SYSTEM | 🌈 STATUS | 💥 VIBES |
-|:--|:--:|--:|
-| 🦜 Bird Engine | 🟢 ONLINE | 💖💖💖💖💖 |
-| 🌸 Glitter Reactor | 🟣 CRITICAL | ✨✨✨✨✨ |
-| 🔥 Taste Restraint | ⚫ OFFLINE | `0%` |
-
-## 🛡️ Badge Barrage
-
-Badges are one of the easiest ways to inject actual colored rectangles into GitHub Markdown.
-
-![Chaos](https://img.shields.io/badge/CHAOS-100%25-ff1493?style=for-the-badge)
-![Bird](https://img.shields.io/badge/BIRD-POWER-00e5ff?style=for-the-badge)
-![Glitter](https://img.shields.io/badge/GLITTER-CRITICAL-b000ff?style=for-the-badge)
-![Taste](https://img.shields.io/badge/TASTE-OPTIONAL-ffea00?style=for-the-badge&labelColor=ff4500)
-
-```md
-![Chaos](https://img.shields.io/badge/CHAOS-100%25-ff1493?style=for-the-badge)
-```
-
-Try Shields styles such as `flat`, `flat-square`, `plastic`, `for-the-badge`, and `social`.
-
-## 🎨 Actual Color: Images & SVGs
-
-Markdown text itself cannot be arbitrarily colored on GitHub. **Images are the escape hatch.**
-
-```md
-![Rainbow divider](./assets/rainbow-divider.svg)
-```
-
-A repository-owned SVG can carry gradients, neon text, patterns, illustrations, and a truly irresponsible palette.
-
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90">
-  <defs>
-    <linearGradient id="rainbow" x1="0" x2="1">
-      <stop offset="0" stop-color="#ff1493"/>
-      <stop offset=".2" stop-color="#ff4500"/>
-      <stop offset=".4" stop-color="#ffe600"/>
-      <stop offset=".6" stop-color="#00f5a0"/>
-      <stop offset=".8" stop-color="#00bfff"/>
-      <stop offset="1" stop-color="#b000ff"/>
-    </linearGradient>
-  </defs>
-  <rect width="100%" height="100%" rx="25" fill="url(#rainbow)"/>
-</svg>
-```
-
-## 🌗 Different Art for Dark & Light GitHub
-
-`<picture>` lets the README mutate with the viewer's theme:
-
-```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/acid-night.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/dayglo-catastrophe.svg">
-  <img alt="Theme-aware banner" src="./assets/dayglo-catastrophe.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/prism-panic/hero-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/prism-panic/hero-day.svg">
+  <img src="./assets/prism-panic/hero-night.svg" width="100%" alt="Prism Panic: a chromatic arcade console with giant rainbow title and faceted prismatic gem">
 </picture>
-```
 
-Thus: **two independently obnoxious palettes.**
+# PRISM PANIC
 
-## 💎 Centered HTML Shrine
+**SPECIMEN 03 / THE README HAS ENTERED A BOSS PHASE**
 
-```html
-<div align="center">
+[01 · Optical gallery](#optical-gallery)　◆　[02 · Recursive console](#recursive-console)　◆　[03 · Renderers in renderers](#renderers-in-renderers)　◆　[04 · Technical notes](./PRISM-NOTES.md)
 
-# 🌈✨ ULTRA BIRD ENGINE ✨🌈
-
-<img src="./assets/logo.gif" width="220" alt="spinning radioactive bird">
-
-**🩷 CYBER • 🧡 GAUDY • 💛 OPEN SOURCE • 💚 UNWISE • 💙 FAST • 💜 BIRD 🩷**
-
-</div>
-```
-
-<div align="center">
-
-### ✨ 🦜 ✨
-
-**🩷 PINK · 🧡 ORANGE · 💛 YELLOW · 💚 GREEN · 💙 CYAN · 💜 PURPLE**
+<sub>All art lives in this repository. Nothing here depends on an external badge service, a script, or custom page CSS.</sub>
 
 </div>
 
-## 📦 Tables as Faux Layout
+<p align="center"><img src="./assets/prism-panic/divider.svg" width="100%" alt=""></p>
 
-| 🩷 FEATURE | 💜 DESCRIPTION |
-|---|---|
-| 🌈 **Chromatic Overdrive** | More hues than responsible interface design permits |
-| ✨ **Sparkle Bus** | Transports glitter at unsafe baud rates |
-| 🦜 **Bird Core** | Cockatoo-certified nonsense processor |
-| 💥 **Retina Assault** | Optional. Allegedly. |
+## Optical gallery
 
-```html
+Four independently clickable viewport cards, each drawn inside its own image sandbox. This is layout as a composition of renders.
+
 <table>
 <tr>
-<td><img src="./assets/pink.gif" width="250"></td>
-<td><img src="./assets/cyan.gif" width="250"></td>
-<td><img src="./assets/purple.gif" width="250"></td>
+<td width="50%" align="center" valign="top"><a href="./assets/prism-panic/rift.svg"><img src="./assets/prism-panic/rift.svg" width="100%" alt="CHROMATIC RIFT"></a><br><b>CHROMATIC RIFT</b><br><sub>false depth / concentric rotating polygons</sub></td>
+<td width="50%" align="center" valign="top"><a href="./assets/prism-panic/opal.svg"><img src="./assets/prism-panic/opal.svg" width="100%" alt="OPAL BLOOM"></a><br><b>OPAL BLOOM</b><br><sub>radial facets / spectral diffraction</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="./assets/prism-panic/lens.svg"><img src="./assets/prism-panic/lens.svg" width="100%" alt="LENTICULAR EYE"></a><br><b>LENTICULAR EYE</b><br><sub>offset rings / impossible parallax</sub></td>
+<td width="50%" align="center" valign="top"><a href="./assets/prism-panic/afterglow.svg"><img src="./assets/prism-panic/afterglow.svg" width="100%" alt="ANALOG AFTERGLOW"></a><br><b>ANALOG AFTERGLOW</b><br><sub>phosphor waves / RGB channel split</sub></td>
 </tr>
 </table>
+
+<p align="center"><img src="./assets/prism-panic/divider.svg" width="100%" alt=""></p>
+
+## Recursive console
+
+<img src="./assets/prism-panic/recursive-console.svg" width="100%" alt="Six concentric retro terminal windows repeat toward a single central gem; no actual windows, scripts, or OS controls.">
+
+**A picture with pictures inside itself.** This is one self-contained SVG, using a shared `symbol` and `use`, then repeated nested SVG viewports. No JavaScript, no external asset dereferencing. The console's art is actually reused inside itself, instead of painting seven unrelated mockups.
+
+<details>
+<summary>🔮 Open the optical layer rack</summary>
+
+### Masked host-color refraction
+
+<img src="./assets/prism-panic/ghost.svg" width="100%" alt="A transparent ribbon pierced by nine transparent elliptical holes; GitHub's own page background shows through.">
+
+The empty spaces really are empty. On light mode the holes are light; on dark mode they are dark. The image is transparent, so the page itself becomes a pigment.
+
+<details>
+<summary>🌀 Enable the slow rave / motion experiment</summary>
+
+This optional exhibit uses slow SVG-local CSS animation (24s orbit, 12s sweep), no flash and no script. Close this panel to hide it. If reduced motion is preferred, the SVG stops its animations.
+
+<img src="./assets/prism-panic/slow-rave.svg" width="100%" alt="Slowly rotating rings with a single gentle scanning beam. Static for reduced-motion preferences.">
+
+[Open SVG source](./assets/prism-panic/slow-rave.svg) · [View static alternative](./assets/prism-panic/lens.svg)
+
+</details>
+
+</details>
+
+<p align="center"><img src="./assets/prism-panic/divider.svg" width="100%" alt=""></p>
+
+## Renderers in renderers
+
+The real recursion is in the stack: Markdown lays out a tiny interface, images act as self-contained drawing stages, and GitHub's native diagram/model renderers turn *text* into new graphics.
+
+<details>
+<summary>🎛️ Native Mermaid palette reactor</summary>
+
+```mermaid
+flowchart LR
+    A((INK)) --> B{{PRISM}}
+    B --> C[ACID]
+    B --> D[OPAL]
+    B --> E[VOID]
+    C --> F((GLOW))
+    D --> F
+    E --> F
+    classDef ink fill:#160f28,stroke:#ff4cb9,stroke-width:3px,color:#fff
+    classDef prism fill:#ffe3a3,stroke:#fa3d9d,stroke-width:3px,color:#31163d
+    classDef acid fill:#b8ff74,stroke:#338c4b,stroke-width:3px,color:#182d24
+    classDef opal fill:#a6fcff,stroke:#4677d9,stroke-width:3px,color:#271754
+    classDef void fill:#57318b,stroke:#fda8f6,stroke-width:3px,color:#fff
+    class A,F ink
+    class B prism
+    class C acid
+    class D opal
+    class E void
 ```
 
-## 🌀 Animated GIF Apocalypse
+The diagram colors are native node styles, not injected page CSS. If the embedded renderer isn't available, the palette is: Ink → Prism → Acid / Opal / Void → Glow.
 
-```html
-<p align="center">
-  <img src="./assets/spinny-thing.gif" width="120">
-  <img src="./assets/flaming-logo.gif" width="400">
-  <img src="./assets/spinny-thing.gif" width="120">
-</p>
-```
+</details>
 
-For authentic 1998-web-page psychic damage: spinning objects, glitter text, flame animations, star fields, tiny looping mascots, aggressively animated dividers. Motion can be inaccessible, though, so deploy the rave responsibly. 💖
+<details>
+<summary>💎 One asset, three named windows: experimental SVG view fragments</summary>
 
-## 🪩 Unicode Is Your Unlicensed Typography Department
+<p align="center"><img src="./assets/prism-panic/spectral-sprite.svg" width="100%" alt="Three gems in one source sprite: Acid, Opal and Void."></p>
 
-**Mathematical:** 𝕽𝖆𝖉𝖎𝖔𝖆𝖈𝖙𝖎𝖛𝖊 · 𝓡𝓪𝓲𝓷𝓫𝓸𝔀 · 𝙱𝚒𝚛𝚍  
-**Fullwidth:** ＣＨＲＯＭＡＴＩＣ ＶＩＯＬＥＮＣＥ  
-**Circled:** Ⓑⓘⓡⓓ Ⓜⓐⓒⓗⓘⓝⓔ  
-**Tiny-ish:** ᴛɪɴʏ ʟɪᴛᴛʟᴇ ᴄʜᴀᴏꜱ  
-**Decorative:** ꧁༺ 🌈 BIRD ZONE 🌈 ༻꧂
+<table><tr>
+<td width="33%" align="center"><img src="./assets/prism-panic/spectral-sprite.svg#acid" width="100%" alt="Acid viewport"><br><b>ACID</b></td>
+<td width="33%" align="center"><img src="./assets/prism-panic/spectral-sprite.svg#opal" width="100%" alt="Opal viewport"><br><b>OPAL</b></td>
+<td width="33%" align="center"><img src="./assets/prism-panic/spectral-sprite.svg#void" width="100%" alt="Void viewport"><br><b>VOID</b></td>
+</tr></table>
 
-⚠️ Fancy Unicode is **not actually font styling**. It can hurt search, copy/paste behavior, screen-reader output, and character coverage. Keep important project names/instructions available in ordinary text too.
+**Experiment, not a compatibility promise:** named SVG `view` fragments ask the browser to select different regions of one asset. If GitHub's image URL rewriting strips fragments, the full sheet is still visible above. The technique is not required for the main design.
 
-## 🧨 GitHub Admonitions = Free Colored-ish Callouts
+</details>
 
-> [!NOTE]
-> 💙 Behold: information, but theatrical.
+<details>
+<summary>🧊 Native 3D rendering / faceted jewel</summary>
+
+A tiny 3D object, defined as plain ASCII STL. [Open the actual 3D specimen](./PRISM-SCULPTURE.md) and rotate it in GitHub's model viewer if available. The textual fallback is a solid faceted jewel with a pointed crown and pavilion.
+
+</details>
+
+<p align="center"><img src="./assets/prism-panic/divider.svg" width="100%" alt=""></p>
+
+<table>
+<tr>
+<td rowspan="2" width="49%" align="center">
+<b>◆ ART DIRECTOR'S CONSOLE</b><br>
+<img src="./assets/prism-panic/opal.svg" width="240" alt="One luminous geometric opal prism"><br>
+<sub><b>MODE:</b> image-only effects<br><b>OUTPUT:</b> actual Markdown</sub>
+</td>
+<td width="51%"><b>01 / ART</b><br><sub>SVG is a drawing stage with masks, patterns, filters and viewports.</sub><br><a href="./PRISM-NOTES.md">View implementation notes ↗</a></td>
+</tr>
+<tr>
+<td><b>02 / ARCHITECTURE</b><br><sub>GitHub-native links and disclosures become the navigation.</sub><br><a href="./SHENANIGANS.md">Visit BirdOS ↗</a></td>
+</tr>
+</table>
 
 > [!TIP]
-> 💚 Put useful instructions inside the visual nonsense so nobody can accuse us of having *only* visual nonsense.
+> The readable text is always present even if images are blocked, and the motion experiment is closed by default.
 
-> [!IMPORTANT]
-> 💜 THE BIRD REQUIRES DEPENDENCIES.
+## Archive access
 
-> [!WARNING]
-> 💛 Production may contain glitter.
-
-> [!CAUTION]
-> ❤️ Do not look directly into `README.md`.
-
-## 🫣 Collapsible Surprise Chambers
-
-<details>
-<summary>🌈✨ CLICK TO BREACH CHROMATIC CONTAINMENT ✨🌈</summary>
-
-<br>
-
-# 💥 SURPRISE, NERD 💥
-
-🩷🧡💛💚🩵💙💜🩷🧡💛💚🩵💙💜
-
-```text
-      .-.
-   🌈(•ө•)🌈
-      /|\
-   ✨ / \ ✨
-```
-
-**The README had a secret boss phase.**
-
-</details>
-
-## 🧬 Code Blocks: Borrow Syntax Highlighting
-
-```javascript
-const BIRD = "🦜";
-const restraint = false;
-const palette = ["🩷", "🧡", "💛", "💚", "🩵", "💙", "💜"];
-
-while (!restraint) {
-  console.log(`${BIRD} ${palette.join("✨")} ABSOLUTELY TASTELESS`);
-}
-```
-
-```diff
-+ 🌈 MORE GLITTER
-+ 🩷 MORE PINK
-+ 🦜 MORE BIRD
-- restraint
-- subtlety
-```
-
-# 🌈 The Maximum-Garishness Stack
-
-1. **Theme-aware `<picture>` hero banner**
-2. **Animated neon project logo**
-3. **A wall of multicolored Shields badges**
-4. **Unicode display heading + ordinary-text subtitle**
-5. **Emoji ornamental dividers**
-6. **Admonition boxes**
-7. **Table-based feature cards with tiny artwork**
-8. **Syntax-highlighted examples**
-9. **Collapsible easter eggs**
-10. **Repo-hosted rainbow SVG section separators**
-11. **Animated demo GIFs**
-12. **A footer banner so loud it can be detected from orbit**
-
----
-
-## ☢️ Specimen: The Full Assault
+The original [Chromatic Violence Lab](./CHROMATIC-VIOLENCE-LAB.md), [Crystal Lab](./CRYSTAL-LAB.md), and [Shenanigans Lab](./SHENANIGANS.md) are preserved on this branch. The original `main` branch is unchanged.
 
 <div align="center">
 
-# ꧁༺ 🩷🌈✨ 𝕭𝕴𝕽𝕯 𝕸𝕬𝕮𝕳𝕴𝕹𝕰 ✨🌈🩷 ༻꧂
+<img src="./assets/prism-panic/divider.svg" width="100%" alt="">
 
-### ＴＨＥ　ＫＥＹＢＯＡＲＤ　ＴＨＡＴ　ＥＳＣＡＰＥＤ　ＣＯＮＴＡＩＮＭＥＮＴ
+**END TRANSMISSION / STILL TOO MUCH COLOR**
 
-![Vibe](https://img.shields.io/badge/VIBE-RADIOACTIVE-ff1493?style=for-the-badge)
-![Unicode](https://img.shields.io/badge/UNICODE-UNHINGED-7b2cff?style=for-the-badge)
-![Bird](https://img.shields.io/badge/BIRD-INSIDE-00d9ff?style=for-the-badge)
-![Subtlety](https://img.shields.io/badge/SUBTLETY-DEPRECATED-ff6a00?style=for-the-badge)
-
-🩷 ══ 🧡 ══ 💛 ══ 💚 ══ 🩵 ══ 💙 ══ 💜
-
-**✨ TYPE WEIRDLY • 🦜 TYPE BIRDLY • 🌈 TYPE LIKE CSS CAN'T STOP YOU ✨**
+[Back to top](#prism-panic) · [Source view](./PRISM-NOTES.md)
 
 </div>
-
-> [!IMPORTANT]
-> 💜 **Normal Markdown is merely the containment vessel.**
-
-| 🌺 | FEATURE | CHAOS |
-|:--:|---|:--:|
-| 🦜 | Kaomoji Engine `(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧` | ██████████ |
-| 🌈 | Fancy Unicode | ██████████ |
-| ✨ | Tool Palette | ██████████ |
-| 🩷 | Good Taste | ░░░░░░░░░░ |
-
-<details>
-<summary>💥 ACTIVATE FORBIDDEN BIRD TECHNOLOGY</summary>
-
-```diff
-+ (づ｡◕‿‿◕｡)づ  ✨🌈✨
-+ 𝕮𝖍𝖗𝖔𝖒𝖆𝖙𝖎𝖈 𝕺𝖛𝖊𝖗𝖉𝖗𝖎𝖛𝖊
-+ ＧＡＲＩＳＨＮＥＳＳ：１００％
-- tasteful restraint
-```
-
-</details>
-
-<div align="center">
-
-🩷🧡💛💚🩵💙💜 **END TRANSMISSION** 💜💙🩵💚💛🧡🩷
-
-</div>
-
-## 🧪 Things GitHub Won't Really Let You Do
-
-Don't plan around arbitrary inline CSS:
-
-```html
-<span style="color: hotpink; font-size: 72px;">CHAOS</span>
-<style>body { background: rainbow; }</style>
-<script>alert("🦜")</script>
-```
-
-You also don't get to replace GitHub's page background, globally choose fonts, or run arbitrary JavaScript.
-
-> `GitHub Markdown + permitted HTML + Unicode + emoji + badges + SVG/GIF/PNG = 🌈 weaponized Lisa Frank terminal energy 🌈`
-
-### 🦜 Final Principle
-
-Accessibility and garishness are not mortal enemies. Give images alt text, preserve ordinary-text versions of important words, don't communicate status by color alone, respect motion sensitivity, and keep the actual instructions legible.
-
-Then make **everything surrounding those instructions look like a cybernetic cockatoo crashed through a rave supply store.** ✨
