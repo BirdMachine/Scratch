@@ -2,6 +2,8 @@
 
 <img width="384" alt="Keywi mascot" src="https://github.com/BirdMachine/Keywi/raw/6fb0a03b777650302dcc5ad22502c8cc9d07757a/assets/file_000000003e3481f5acdf9449f6204a26.png" />
 
+<img width="136" alt="Keywi actual Android launcher icon" src="https://github.com/BirdMachine/Keywi/raw/6fb0a03b777650302dcc5ad22502c8cc9d07757a/app/src/main/res/drawable-xxxhdpi/keywi_launcher_foreground.png" />
+
 # 🥝 KEYWI
 
 **🌈 A violently chromatic keyboard mutated for me 🩷✨**
